@@ -7,6 +7,9 @@ import { Home } from '@/modules/dashboard/Home';
 import { Teachers } from '@/modules/teacher/Teachers';
 import { Students } from '@/modules/student/Students';
 import { TeacherDetailsPage } from '@/modules/teacher/TeacherDetailsPage';
+import { Billing } from '@/modules/billing/Billing';
+import { Settings } from '@/modules/settings/Settings';
+import { Exams } from '@/modules/exams/Exams';
 import { useAuth } from '@/context/AuthContext';
 
 export const AppRoutes = () => {
@@ -39,6 +42,9 @@ export const AppRoutes = () => {
                     <Route path="teachers" element={<Teachers />} />
                     <Route path="teachers/:id" element={<TeacherDetailsPage />} />
                     <Route path="students" element={<Students />} />
+                    <Route path="billing" element={<Billing />} />
+                    <Route path="settings" element={<Settings />} />
+                    <Route path="exams" element={<Exams />} />
                 </Route>
             </Route>
 

@@ -70,7 +70,10 @@ export const StudentDetailsPanel = ({ student, onClose }: StudentDetailsPanelPro
 
             {/* About Section */}
             <div className="w-full text-left">
-                <h3 className="text-sm font-bold text-gray-800 mb-8">About</h3>
+                <h3 className="text-sm font-bold text-gray-800 mb-4">About</h3>
+                <p className="text-sm text-gray-400 mb-8 leading-relaxed">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                </p>
 
                 <div className="flex w-full mb-8">
                     <div className="flex-1">
